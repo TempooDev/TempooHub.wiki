@@ -9,7 +9,7 @@ Editor MDX con Vista Dividida. El sistema debe proporcionar un editor de texto q
  Gestión de Metadatos SEO. Cada post debe tener campos asociados editables para: Título Principal (H1), Slug (URL amigable, autogenerado del título pero editable), Descripción corta (para meta tags) y Fecha de publicación.
 
 ##### RF-CMS-03:
- Carga de Imágenes Drag & Drop. El usuario debe poder arrastrar una imagen desde su escritorio directamente al editor de Markdown. El sistema debe subirla a un almacenamiento (ej: S3, Cloudinary o local) e insertar automáticamente la sintaxis Markdown de imagen (![alt](url)) en el punto del cursor.
+ Carga de Imágenes Drag & Drop. El usuario debe poder arrastrar una imagen desde su escritorio directamente al editor de Markdown. El sistema debe subirla a un almacenamiento (ej: S3, Cloudinary o local) e insertar automáticamente la sintaxis Markdown de imagen en el punto del cursor.
 
 ##### RF-CMS-04:
  Guardado de Borradores (Auto-save). El sistema debe guardar automáticamente el contenido del editor cada pocos segundos para evitar pérdida de datos. Debe existir un botón explícito de "Guardar".
