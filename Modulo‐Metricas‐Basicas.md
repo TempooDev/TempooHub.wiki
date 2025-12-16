@@ -1,3 +1,4 @@
+# Módulo 3: Métricas Básicas (Analytics)
 El objetivo es tener una "foto" rápida del rendimiento sin entrar en la complejidad de un Google Analytics completo.
 
 ##### RF-MET-01: Agregación de Visitas Web (Blog).
