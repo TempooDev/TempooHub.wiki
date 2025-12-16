@@ -35,5 +35,4 @@
 ### ⚪ Acerca del Proyecto
 
 * [Roadmap / Futuro](Roadmap)
-* [Cómo Contribuir](Contribuir)
-* [Licencia](LICENSE)
+* [Requisitos Funcionales](Requisitos-Funcionales)
