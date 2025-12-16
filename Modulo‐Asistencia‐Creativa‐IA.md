@@ -1,3 +1,4 @@
+# Módulo 5: Asistencia Creativa con IA ‐ Generador de Títulos y Hooks
 Este módulo utiliza una API de LLM (como OpenAI GPT-4o-mini o Claude Haiku) para eliminar el bloqueo del escritor.
 
 Objetivo: Acelerar la creación de variantes de títulos y textos introductorios atractivos basándose en el contenido que ya has escrito.
