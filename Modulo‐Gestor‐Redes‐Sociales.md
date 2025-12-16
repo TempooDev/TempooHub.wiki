@@ -1,3 +1,4 @@
+# Módulo 2: Gestor de Redes Sociales (El Distribuidor)
 El objetivo es tomar un post del blog y adaptarlo a los formatos específicos de cada red sin copiar y pegar manualmente.
 
 #### 2.1. Conexión y Configuración
