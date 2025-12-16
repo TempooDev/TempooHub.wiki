@@ -1,3 +1,4 @@
+# Módulo 4: Integraciones Técnicas ‐ Webhooks de Despliegue
 Este módulo es crítico si tu web pública usa tecnología SSG (Static Site Generation) como Astro, Next.js (app router static) o Jekyll, alojada en plataformas como Vercel, Netlify o Cloudflare Pages. Conecta el "Guardar" de tu CMS con el "Publicar" de tu web real.
 
 Objetivo: Automatizar o facilitar la reconstrucción (rebuild) del sitio web estático cuando hay cambios en el contenido.
