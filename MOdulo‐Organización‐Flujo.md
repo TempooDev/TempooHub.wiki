@@ -1,3 +1,4 @@
+# Módulo 6: Organización y Flujo ‐ Calendario Visual Unificado
 Este módulo proporciona la "vista de pájaro" de tu estrategia de contenidos.
 
 Objetivo: Visualizar y gestionar en una sola pantalla cuándo se publica todo el contenido (blog y redes) para detectar huecos o saturación.
