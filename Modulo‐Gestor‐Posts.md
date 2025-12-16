@@ -1,3 +1,4 @@
+# Módulo 1: Gestor de Posts del Blog
 El objetivo es crear una experiencia de escritura técnica fluida y gestionar el inventario de contenido de tu web.
 
 #### 1.1. Creación y Edición (El Editor)
